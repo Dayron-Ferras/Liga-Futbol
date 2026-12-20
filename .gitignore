@@ -1,0 +1,20 @@
+﻿# Dependencias
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Variables de entorno
+.env
+backend/.env
+frontend/.env
+
+# Uploads
+uploads/
+backend/uploads/
+
+# No-repo
+_no_repo/
+
+# Sistema
+.DS_Store
+Thumbs.db
